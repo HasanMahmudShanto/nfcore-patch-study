@@ -87,4 +87,4 @@ Because every pipeline and nf-core/modules are pinned to fixed commits, a fresh 
 
 ## Contact
 
-[Your Name], [your.email@example.com]
+[Hasan Mahmud Shanto], [mahmudshanto619@gmail.com]
