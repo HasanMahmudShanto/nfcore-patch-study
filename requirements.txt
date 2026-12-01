@@ -1,0 +1,5 @@
+nf-core==4.2.2
+pandas
+scipy
+matplotlib
+jupyter
